@@ -8,7 +8,7 @@ export function ServiceArea() {
       <div className="wrap">
         <div className="section-head">
           <span className="kicker">Where We Work</span>
-          <h2>Serving Metro Atlanta</h2>
+          <h2>Junk Removal Service Areas In Metro Atlanta</h2>
           <p>
             Same-day and next-day service across the metro. Do not see your city?
             Call, we most likely cover it.

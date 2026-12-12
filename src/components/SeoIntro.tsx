@@ -1,24 +1,76 @@
+import Image from "next/image";
+import { Icon } from "@/components/icons";
+import type { IconName } from "@/components/icons";
+
+const reasons: { icon: IconName; title: string; body: string }[] = [
+  {
+    icon: "pin",
+    title: "Locally Owned",
+    body: "A local crew that answers the phone and shows up, not a national chain call center.",
+  },
+  {
+    icon: "shield",
+    title: "Licensed & Insured",
+    body: "Fully covered on every job, so your home and property are protected.",
+  },
+  {
+    icon: "tag",
+    title: "Upfront Pricing",
+    body: "You know the price before we load anything. No surprise fees at the curb.",
+  },
+  {
+    icon: "recycle",
+    title: "Donate & Recycle",
+    body: "We sort for donation and recycling before anything heads to the landfill.",
+  },
+];
+
 export function SeoIntro() {
   return (
-    <section className="section seo-band" aria-label="About Southern Peach Junk Removal">
-      <div className="wrap">
-        <div className="seo-inner">
-          <h2>Metro Atlanta Junk Removal, Dumpster Rental, And Light Demolition</h2>
+    <section className="section about-band" id="about">
+      <div className="wrap about-grid">
+        <div className="about-photo">
+          <Image
+            src="/work/crew-truck-atlanta.jpg"
+            alt="Southern Peach Junk Removal truck and dump trailer on a job site in Atlanta, Georgia"
+            fill
+            sizes="(max-width: 960px) 100vw, 460px"
+          />
+          <div className="about-badge">
+            <strong>Same-Day</strong>
+            <span>Junk Removal Across Metro Atlanta</span>
+          </div>
+        </div>
+
+        <div className="about-copy">
+          <span className="kicker">Locally Owned In Metro Atlanta</span>
+          <h2>Your Local Junk Removal Company In Atlanta, GA</h2>
           <p>
-            Southern Peach Junk Removal handles junk removal, dumpster rentals, and
-            light demolition across Metro Atlanta, from Alpharetta and Marietta to
-            Decatur, Sandy Springs, and the neighborhoods in between. Whether it is a
-            single mattress, a full garage cleanout, a storage unit, or an entire
-            estate, our crew does the lifting, loading, and cleanup so you do not
-            have to.
+            Southern Peach Junk Removal is a locally owned junk removal and dumpster
+            rental company serving Atlanta and the surrounding metro, from
+            Alpharetta, Roswell, and Marietta to Decatur and Sandy Springs. A single
+            mattress, a full garage cleanout, a storage unit, or an entire estate,
+            our crew does all the lifting, loading, and cleanup.
           </p>
           <p>
-            We price every job by how much space it takes up in the truck, give you
-            that price up front, and keep it the same from the first photo to the
-            last load. Most of what we haul gets donated or recycled instead of going
-            straight to the landfill. Need a dumpster instead of a full-service haul?
-            We drop a dump trailer in your driveway and pick it up when you are done.
+            Every job is priced by how much room it takes in the truck. You get that
+            price up front, before we lift anything, and it stays the same from the
+            first photo to the last load. Most of what we haul is donated or recycled
+            instead of going straight to the landfill.
           </p>
+          <div className="about-reasons">
+            {reasons.map((r) => (
+              <div className="about-reason" key={r.title}>
+                <span className="about-ico">
+                  <Icon name={r.icon} />
+                </span>
+                <div>
+                  <h3>{r.title}</h3>
+                  <p>{r.body}</p>
+                </div>
+              </div>
+            ))}
+          </div>
         </div>
       </div>
     </section>

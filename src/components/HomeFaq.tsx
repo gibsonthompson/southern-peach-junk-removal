@@ -12,7 +12,7 @@ export function HomeFaq() {
             Atlanta.
           </p>
         </div>
-        <div className="faq-list">
+        <div className="faq-list faq-list-2">
           {homeFaqs.map((f) => (
             <div className="faq" key={f.q}>
               <h3>{f.q}</h3>

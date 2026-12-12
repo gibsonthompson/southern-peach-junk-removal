@@ -8,7 +8,7 @@ export function WhatWeHaul() {
       <div className="wrap">
         <div className="section-head">
           <span className="kicker">If It&apos;s In The Way, It&apos;s Gone</span>
-          <h2>What We Haul</h2>
+          <h2>What We Haul Away</h2>
           <p>
             Non-hazardous household, commercial, and outdoor material. Not sure
             about something? Just ask.

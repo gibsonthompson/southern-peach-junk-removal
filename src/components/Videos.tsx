@@ -53,7 +53,7 @@ export function Videos() {
       <div className="wrap">
         <div className="section-head">
           <span className="kicker">See Us In Action</span>
-          <h2>Straight From The Job</h2>
+          <h2>Our Crew On The Job Around Atlanta</h2>
           <p>
             Real crews, real trucks, real hauls around metro Atlanta. Tap any clip
             to play.

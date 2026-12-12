@@ -7,7 +7,6 @@ import { Videos } from "@/components/Videos";
 import { Audiences } from "@/components/Audiences";
 import { Process } from "@/components/Process";
 import { WhatWeHaul } from "@/components/WhatWeHaul";
-import { WhyUs } from "@/components/WhyUs";
 import { ServiceArea } from "@/components/ServiceArea";
 import { HomeFaq } from "@/components/HomeFaq";
 import { CTA } from "@/components/CTA";
@@ -70,12 +69,11 @@ export default function HomePage() {
         <Hero />
         <Services />
         <SeoIntro />
+        <Process />
         <Gallery />
         <Videos />
-        <Audiences />
-        <Process />
         <WhatWeHaul />
-        <WhyUs />
+        <Audiences />
         <ServiceArea />
         <HomeFaq />
         <CTA />

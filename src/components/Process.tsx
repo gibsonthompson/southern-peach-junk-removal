@@ -28,7 +28,7 @@ export function Process() {
       <div className="wrap">
         <div className="section-head">
           <span className="kicker">How It Works</span>
-          <h2>Three Steps, Zero Hassle</h2>
+          <h2>How Our Junk Removal Service Works</h2>
         </div>
         <div className="proc-grid">
           {steps.map((s) => (

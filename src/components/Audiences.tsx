@@ -20,7 +20,7 @@ export function Audiences() {
       <div className="wrap">
         <div className="section-head">
           <span className="kicker">Who We Help</span>
-          <h2>Homes And Businesses</h2>
+          <h2>Residential And Commercial Junk Removal</h2>
           <p>
             The same crew and the same straight pricing, whether it is one room or
             an entire building.

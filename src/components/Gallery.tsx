@@ -22,7 +22,7 @@ export function Gallery() {
       <div className="wrap">
         <div className="section-head">
           <span className="kicker">Our Work</span>
-          <h2>Recent Jobs Around Atlanta</h2>
+          <h2>Recent Junk Removal Jobs Around Atlanta</h2>
           <p>
             Real hauls from around the metro, from a pile of construction debris
             to a full backyard deck taken down to nothing.
