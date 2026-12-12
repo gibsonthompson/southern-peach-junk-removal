@@ -1891,3 +1891,54 @@ p {
   border-color: var(--orange);
   color: #fff;
 }
+
+/* ===== hero H1 with keyword line ===== */
+.hero-h1 {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.hero-h1-big {
+  font-size: clamp(54px, 7.4vw, 108px);
+  line-height: 0.96;
+  display: block;
+}
+.hero-h1-kw {
+  font-family: var(--font-archivo), sans-serif;
+  font-weight: 700;
+  font-size: clamp(15px, 1.7vw, 19px);
+  line-height: 1.35;
+  letter-spacing: 0.01em;
+  color: var(--muted);
+  text-wrap: balance;
+  max-width: 30ch;
+}
+
+/* ===== SEO intro band ===== */
+.seo-band {
+  background: var(--ink);
+  border-top: 1px solid var(--line);
+}
+.seo-inner {
+  max-width: 760px;
+}
+.seo-inner h2 {
+  font-family: var(--font-archivo), sans-serif;
+  font-weight: 900;
+  font-size: clamp(26px, 3.4vw, 40px);
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  color: #fff;
+  text-wrap: balance;
+  margin-bottom: 22px;
+}
+.seo-inner p {
+  color: var(--muted);
+  font-size: 17px;
+  line-height: 1.7;
+  margin-bottom: 18px;
+}
+.seo-inner p:last-child {
+  margin-bottom: 0;
+}

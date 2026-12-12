@@ -10,15 +10,16 @@ export function Hero() {
             <span className="dot" />
             Serving Metro Atlanta
           </span>
-          <h1 className="display chrome">
-            Your Junk,
-            <br />
-            Gone Today.
+          <h1 className="hero-h1">
+            <span className="display chrome hero-h1-big">Your Junk, Gone Today.</span>
+            <span className="hero-h1-kw">
+              Metro Atlanta Junk Removal, Dumpster Rental &amp; Light Demolition
+            </span>
           </h1>
           <p className="sub">
-            Junk removal, dumpster rentals, and light demolition across metro
-            Atlanta. <b>Point at what has to go and we load it, haul it, and clean
-            up</b>, most of it recycled or donated.
+            Point at what has to go and we load it, haul it, and clean up. Same-day
+            service across the metro, <b>upfront pricing</b>, and most of it recycled
+            or donated.
           </p>
           <div className="hero-cta">
             <a className="btn btn-primary" href="/quote">
@@ -41,7 +42,9 @@ export function Hero() {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/logo-black.png"
-            alt="Southern Peach Junk Removal, Atlanta skyline inside a Georgia peach"
+            alt="Southern Peach Junk Removal, serving Metro Atlanta"
+            width={700}
+            height={532}
           />
         </div>
       </div>

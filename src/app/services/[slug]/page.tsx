@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getService, services } from "@/data/services";
+import { locations } from "@/data/locations";
 import { site } from "@/data/site";
 import { ServicePageTemplate } from "@/components/ServicePageTemplate";
 
@@ -51,7 +52,7 @@ export default function ServicePage({
         telephone: site.phone,
         url: site.url,
       },
-      areaServed: { "@type": "City", name: "Atlanta, GA" },
+      areaServed: locations.map((l) => ({ "@type": "City", name: `${l.name}, GA` })),
     },
     {
       "@context": "https://schema.org",

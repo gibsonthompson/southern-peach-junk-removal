@@ -29,8 +29,8 @@ export function WhyUs() {
     <section className="section why-band">
       <div className="wrap">
         <div className="section-head">
-          <span className="kicker">Why Peach State</span>
-          <h2>Why Atlanta Calls Us</h2>
+          <span className="kicker">Why Southern Peach</span>
+          <h2>Why Atlanta Calls Southern Peach</h2>
         </div>
         <div className="why-grid">
           {reasons.map((r) => (
