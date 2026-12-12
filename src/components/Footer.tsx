@@ -1,4 +1,7 @@
+import Image from "next/image";
+import Link from "next/link";
 import { site } from "@/data/site";
+import logoBlack from "../../public/logo-black.png";
 
 export function Footer() {
   return (
@@ -6,33 +9,32 @@ export function Footer() {
       <div className="wrap">
         <div className="foot-top">
           <div className="foot-brand">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img className="foot-logo" src="/logo-black.png" alt={site.name} />
+            <Image className="foot-logo" src={logoBlack} alt={site.name} sizes="92px" />
             <p>{site.description}</p>
           </div>
           <div className="foot-col">
             <h4>Services</h4>
-            <a href="#services">Junk Removal</a>
-            <a href="#services">Dumpster Rental</a>
-            <a href="#services">Light Demolition</a>
-            <a href="#services">Estate Cleanouts</a>
-            <a href="#services">Construction Debris</a>
+            <Link href="/services/junk-removal">Junk Removal</Link>
+            <Link href="/services/dumpster-rental">Dumpster Rental</Link>
+            <Link href="/services/light-demolition">Light Demolition</Link>
+            <Link href="/services/estate-cleanouts">Estate Cleanouts</Link>
+            <Link href="/services/construction-debris-removal">Construction Debris</Link>
           </div>
           <div className="foot-col">
             <h4>Service Area</h4>
-            <a href="/service-area/atlanta">Atlanta</a>
-            <a href="/service-area/alpharetta">Alpharetta</a>
-            <a href="/service-area/roswell">Roswell</a>
-            <a href="/service-area/marietta">Marietta</a>
-            <a href="/service-area">All areas</a>
+            <Link href="/service-area/atlanta">Atlanta</Link>
+            <Link href="/service-area/alpharetta">Alpharetta</Link>
+            <Link href="/service-area/roswell">Roswell</Link>
+            <Link href="/service-area/marietta">Marietta</Link>
+            <Link href="/service-area">All Areas</Link>
           </div>
           <div className="foot-col">
             <h4>Get A Quote</h4>
             <a className="foot-phone" href={site.phoneHref}>
               {site.phone}
             </a>
-            <a href="#quote">Request a free quote</a>
-            <a href="/service-area">Check your area</a>
+            <Link href="/quote">Request A Free Quote</Link>
+            <Link href="/service-area">Check Your Area</Link>
           </div>
         </div>
         <div className="foot-bottom">

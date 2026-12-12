@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useState } from "react";
 
 const clips = [
@@ -32,8 +33,7 @@ function VideoCard({
             onClick={() => setPlaying(true)}
             aria-label={`Play video: ${label}`}
           >
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={poster} alt={label} loading="lazy" />
+            <Image src={poster} alt={label} fill sizes="(max-width: 560px) 210px, 240px" />
             <span className="vid-play" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="currentColor">
                 <path d="M8 5v14l11-7z" />

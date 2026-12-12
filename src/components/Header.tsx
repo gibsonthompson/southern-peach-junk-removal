@@ -1,6 +1,8 @@
+import Image from "next/image";
 import Link from "next/link";
 import { site } from "@/data/site";
 import { Icon } from "@/components/icons";
+import peachMark from "../../public/peach-mark.png";
 
 const navLinks = [
   { href: "/services", label: "Services" },
@@ -14,8 +16,7 @@ export function Header() {
     <header className="site-header">
       <div className="wrap nav">
         <Link href="/" aria-label={`${site.name} home`}>
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img className="logo" src="/peach-mark.png" alt={site.name} />
+          <Image className="logo" src={peachMark} alt={site.name} priority sizes="81px" />
         </Link>
         <nav className="nav-links">
           {navLinks.map((l) => (

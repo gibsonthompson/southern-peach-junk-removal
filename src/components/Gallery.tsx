@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 const gallery = [
   { src: "/work/debris-pile.jpg", caption: "Construction Debris" },
   { src: "/work/debris-foundation.jpg", caption: "Before The Haul" },
@@ -30,8 +32,7 @@ export function Gallery() {
         <div className="gal-grid">
           {gallery.map((g) => (
             <div className="gal" key={g.src}>
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={g.src} alt={g.caption} loading="lazy" />
+              <Image src={g.src} alt={g.caption} fill sizes="(max-width: 560px) 50vw, (max-width: 960px) 100vw, 390px" />
               <div className="cap">{g.caption}</div>
             </div>
           ))}
@@ -47,8 +48,7 @@ export function Gallery() {
             {deckProcess.map((p, i) => (
               <figure className="pstep" key={p.src}>
                 <div className="pstep-img">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={p.src} alt={p.label} loading="lazy" />
+                  <Image src={p.src} alt={p.label} fill sizes="(max-width: 720px) 50vw, 290px" />
                   <span className="pnum">{String(i + 1).padStart(2, "0")}</span>
                 </div>
                 <figcaption>{p.label}</figcaption>
