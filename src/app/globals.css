@@ -1942,3 +1942,31 @@ p {
 .seo-inner p:last-child {
   margin-bottom: 0;
 }
+
+/* ===== hero with real crew cutouts ===== */
+.hero-people {
+  overflow: hidden;
+}
+.hero-people .hero-grid {
+  align-items: center;
+}
+.hero-crew {
+  position: relative;
+  align-self: end;
+  justify-self: end;
+}
+.hero-crew img {
+  display: block;
+  width: min(44vw, 580px);
+  height: auto;
+  filter: drop-shadow(0 26px 46px rgba(0, 0, 0, 0.65));
+}
+@media (max-width: 960px) {
+  .hero-crew {
+    justify-self: center;
+    margin-top: 10px;
+  }
+  .hero-crew img {
+    width: min(82vw, 420px);
+  }
+}

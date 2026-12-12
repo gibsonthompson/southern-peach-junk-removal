@@ -3,7 +3,7 @@ import { Icon } from "@/components/icons";
 
 export function Hero() {
   return (
-    <section className="hero" id="top">
+    <section className="hero hero-people" id="top">
       <div className="wrap hero-grid">
         <div className="hero-copy">
           <span className="hero-eyebrow">
@@ -38,13 +38,14 @@ export function Hero() {
             ))}
           </div>
         </div>
-        <div className="hero-art">
+        <div className="hero-crew">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/logo-black.png"
-            alt="Southern Peach Junk Removal, serving Metro Atlanta"
-            width={700}
-            height={532}
+            src="/crew-group.webp"
+            alt="The Southern Peach Junk Removal crew serving Metro Atlanta"
+            width={805}
+            height={772}
+            fetchPriority="high"
           />
         </div>
       </div>
