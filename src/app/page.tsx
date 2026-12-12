@@ -4,7 +4,6 @@ import { Services } from "@/components/Services";
 import { SeoIntro } from "@/components/SeoIntro";
 import { Gallery } from "@/components/Gallery";
 import { Videos } from "@/components/Videos";
-import { Crew } from "@/components/Crew";
 import { Audiences } from "@/components/Audiences";
 import { Process } from "@/components/Process";
 import { WhatWeHaul } from "@/components/WhatWeHaul";
@@ -27,7 +26,7 @@ const localBusinessSchema = {
   description: site.description,
   url: site.url,
   telephone: site.phone,
-  image: `${site.url}/crew-banner.jpg`,
+  image: `${site.url}/opengraph-image.jpg`,
   logo: `${site.url}/logo-black.png`,
   priceRange: "$$",
   slogan: site.tagline,
@@ -71,7 +70,6 @@ export default function HomePage() {
         <Hero />
         <Services />
         <SeoIntro />
-        <Crew />
         <Gallery />
         <Videos />
         <Audiences />

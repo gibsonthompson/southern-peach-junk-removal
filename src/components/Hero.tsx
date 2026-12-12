@@ -1,10 +1,13 @@
+import Image from "next/image";
 import { site } from "@/data/site";
 import { Icon } from "@/components/icons";
+import crewLeft from "@/assets/crew-left.png";
+import crewRight from "@/assets/crew-right.png";
 
 export function Hero() {
   return (
-    <section className="hero hero-people" id="top">
-      <div className="wrap hero-grid">
+    <section className="hero" id="top">
+      <div className="wrap hero-inner">
         <div className="hero-copy">
           <span className="hero-eyebrow">
             <span className="dot" />
@@ -38,16 +41,23 @@ export function Hero() {
             ))}
           </div>
         </div>
-        <div className="hero-crew">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src="/crew-group.webp"
-            alt="The Southern Peach Junk Removal crew serving Metro Atlanta"
-            width={805}
-            height={772}
-            fetchPriority="high"
-          />
-        </div>
+      </div>
+
+      <div className="hero-crew">
+        <Image
+          src={crewLeft}
+          alt="Southern Peach Junk Removal crew member giving a thumbs up"
+          className="crew crew-l"
+          priority
+          sizes="(max-width: 1099px) 54vw, 34vw"
+        />
+        <Image
+          src={crewRight}
+          alt="Southern Peach Junk Removal crew member smiling with two thumbs up"
+          className="crew crew-r"
+          priority
+          sizes="(max-width: 1099px) 54vw, 34vw"
+        />
       </div>
     </section>
   );
