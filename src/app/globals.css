@@ -1948,7 +1948,7 @@ p {
   animation: crewRise 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) both;
 }
 .hero-crew .crew-l {
-  --nat: calc(50% - var(--copy-w) / 2 - var(--ch) * 0.6);
+  --nat: calc(50% - var(--copy-w) / 2 - var(--ch) * 0.625);
   left: clamp(calc(var(--nat) - 240px), 0px, var(--nat));
 }
 .hero-crew .crew-r {
