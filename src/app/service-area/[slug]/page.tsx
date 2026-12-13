@@ -8,18 +8,18 @@ import type { Photo } from "@/data/service-content";
 
 // Real job photos, rotated across cities. Location-tagged shots only on their own city.
 const heroPool: Photo[] = [
-  { src: "/work/svc-dumpster-rental.jpg", alt: "Southern Peach pickup truck towing a black dump trailer in a residential driveway" },
+  { src: "/work/svc-dumpster-rental.jpg", alt: "Southern Peach pickup truck towing a black dump trailer in a residential driveway", clip: "/clips/truck-trailer.mp4" },
   { src: "/work/deck-hauled.jpg", alt: "Backyard cleared after a deck demolition, with the loaded Southern Peach dump trailer behind it" },
-  { src: "/work/svc-junk-removal.jpg", alt: "Mattress, boxes and household junk piled in a carport, ready for a Southern Peach pickup" },
-  { src: "/work/job-furniture-pile.jpg", alt: "Old furniture and household items gathered under a carport for removal" },
+  { src: "/work/svc-junk-removal.jpg", alt: "Mattress, boxes and household junk piled in a carport, ready for a Southern Peach pickup", clip: "/clips/junk-pile.mp4" },
+  { src: "/work/job-cabinets-pile.jpg", alt: "Old kitchen cabinets and household junk staged for haul-off", clip: "/clips/cabinets-pile.mp4" },
   { src: "/work/deck-tearout.jpg", alt: "Southern Peach crew tearing out an old backyard deck" },
-  { src: "/work/svc-light-demolition.jpg", alt: "Southern Peach crew member pulling up old flooring during an interior tear-out" },
+  { src: "/work/svc-light-demolition.jpg", alt: "Southern Peach crew member pulling up old flooring during an interior tear-out", clip: "/clips/floor-tearout.mp4" },
   { src: "/work/debris-pile.jpg", alt: "Pile of brick, lumber and construction debris before removal" },
   { src: "/work/deck-cleared.jpg", alt: "Backyard left clean and level after an old deck was removed" },
 ];
 const cityPhotos: Record<string, Photo> = {
-  cumming: { src: "/work/job-cumming-truck.jpg", alt: "Southern Peach truck with a loaded trailer at a home in Cumming, Georgia" },
-  atlanta: { src: "/work/job-excavator-loading.jpg", alt: "Excavator loading debris into a Southern Peach dump trailer on an Atlanta job site" },
+  cumming: { src: "/work/job-cumming-truck.jpg", alt: "Southern Peach truck with a loaded trailer at a home in Cumming, Georgia", clip: "/clips/truck-home.mp4" },
+  atlanta: { src: "/work/job-excavator-loading.jpg", alt: "Excavator loading debris into a Southern Peach dump trailer on an Atlanta job site", clip: "/clips/excavator.mp4" },
 };
 function photoFor(slug: string, index: number): Photo {
   return cityPhotos[slug] ?? heroPool[index % heroPool.length];

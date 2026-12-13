@@ -8,6 +8,7 @@ import { site } from "@/data/site";
 import { locations } from "@/data/locations";
 import { getService, type Faq } from "@/data/services";
 import { serviceContent, type Photo } from "@/data/service-content";
+import { LoopMedia } from "@/components/LoopMedia";
 
 type Crumb = { label: string; href?: string };
 
@@ -67,7 +68,7 @@ export function PhotoHero({
           </div>
         </div>
         <div className="page-hero-photo">
-          <Image src={photo.src} alt={photo.alt} fill priority sizes="(max-width: 960px) 100vw, 520px" />
+          <LoopMedia src={photo.src} alt={photo.alt} clip={photo.clip} priority sizes="(max-width: 960px) 100vw, 520px" />
           <div className="page-hero-badge">
             <strong>{badgeTop}</strong>
             <span>{badgeBottom}</span>
@@ -148,7 +149,7 @@ export function PhotoPair({ photos }: { photos: [Photo, Photo] }) {
       {photos.map((p) => (
         <figure key={p.src}>
           <div className="photo-pair-img">
-            <Image src={p.src} alt={p.alt} fill sizes="(max-width: 960px) 50vw, 340px" />
+            <LoopMedia src={p.src} alt={p.alt} clip={p.clip} sizes="(max-width: 960px) 50vw, 340px" />
           </div>
         </figure>
       ))}
@@ -194,7 +195,7 @@ export function RelatedServices({ slugs, h2 }: { slugs: string[]; h2: string }) 
           {items.map(({ svc, content }) => (
             <Link className="related-card" href={`/services/${svc!.slug}`} key={svc!.slug}>
               <div className="related-photo">
-                <Image src={content!.photo.src} alt={content!.photo.alt} fill sizes="(max-width: 960px) 100vw, 380px" />
+                <LoopMedia src={content!.photo.src} alt={content!.photo.alt} clip={content!.photo.clip} sizes="(max-width: 960px) 100vw, 380px" />
               </div>
               <div className="related-body">
                 <h3>{svc!.name}</h3>

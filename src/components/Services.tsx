@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { LoopMedia } from "@/components/LoopMedia";
 import Link from "next/link";
 import { Icon } from "@/components/icons";
 import type { IconName } from "@/components/icons";
@@ -8,6 +8,7 @@ type Card = {
   name: string;
   icon: IconName;
   img: string;
+  clip: string;
   alt: string;
   body: string;
   links: { slug: string; label: string }[];
@@ -19,6 +20,7 @@ const cards: Card[] = [
     name: "Junk Removal",
     icon: "trash",
     img: "/work/svc-junk-removal.jpg",
+    clip: "/clips/junk-pile.mp4",
     alt: "Pile of furniture, a mattress and household junk ready for removal in a Metro Atlanta carport",
     body: "Full-service junk removal for homes and businesses. We carry it out from wherever it sits, load it, haul it, and sweep up behind us. One item or a whole house, same day when you need it.",
     links: [
@@ -33,6 +35,7 @@ const cards: Card[] = [
     name: "Dumpster Rental",
     icon: "trailer",
     img: "/work/svc-dumpster-rental.jpg",
+    clip: "/clips/truck-trailer.mp4",
     alt: "Southern Peach dump trailer dropped off in a residential driveway for a dumpster rental",
     body: "Dump trailer rental for renovations, roofing, cleanouts, and big projects. We drop it in your driveway, you fill it at your own pace, and we haul it off when you are done. No permits and no dump runs.",
     links: [
@@ -47,6 +50,7 @@ const cards: Card[] = [
     name: "Light Demolition",
     icon: "demo",
     img: "/work/svc-light-demolition.jpg",
+    clip: "/clips/floor-tearout.mp4",
     alt: "Southern Peach crew member pulling up old flooring during an interior tear-out",
     body: "Sheds, decks, fences, playsets, and hot tubs taken down, plus interior tear-outs like flooring, cabinets, and drywall. We do the demolition and haul every piece away in the same trip.",
     links: [
@@ -77,7 +81,7 @@ export function Services({ city }: { city?: string } = {}) {
           {cards.map((c) => (
             <article className="svc" key={c.slug}>
               <div className="svc-photo">
-                <Image src={c.img} alt={c.alt} fill sizes="(max-width: 960px) 100vw, 380px" />
+                <LoopMedia src={c.img} alt={c.alt} clip={c.clip} sizes="(max-width: 960px) 100vw, 380px" />
                 <span className="svc-ico">
                   <Icon name={c.icon} />
                 </span>

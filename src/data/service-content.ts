@@ -1,6 +1,7 @@
 import type { Faq } from "@/data/services";
 
-export type Photo = { src: string; alt: string };
+// clip: optional short muted loop shown in place of the still (still is the poster)
+export type Photo = { src: string; alt: string; clip?: string };
 
 export type ServiceContent = {
   photo: Photo;
@@ -14,15 +15,13 @@ export type ServiceContent = {
 
 // Shared job photos (all real Southern Peach jobs)
 const P = {
-  junkPile: { src: "/work/svc-junk-removal.jpg", alt: "Mattress, boxes and household junk piled in a carport, ready for a Southern Peach junk removal pickup" },
-  trailerDriveway: { src: "/work/svc-dumpster-rental.jpg", alt: "Southern Peach pickup truck towing a black dump trailer in a residential driveway" },
-  floorTearout: { src: "/work/svc-light-demolition.jpg", alt: "Southern Peach crew member pulling up old flooring during an interior tear-out" },
-  furniturePile: { src: "/work/job-furniture-pile.jpg", alt: "Old furniture, chairs, boards and household items gathered under a carport for removal" },
-  cabinetsPile: { src: "/work/job-cabinets-pile.jpg", alt: "Old mattress, cabinet drawers and bagged junk staged for haul-off" },
-  truckHouse: { src: "/work/job-cumming-truck.jpg", alt: "Southern Peach truck with a loaded trailer parked at a home in Cumming, Georgia" },
-  excavator: { src: "/work/job-excavator-loading.jpg", alt: "Excavator loading debris into a Southern Peach dump trailer on an Atlanta job site" },
-  fleet: { src: "/work/job-trailer-fleet.jpg", alt: "Southern Peach dump trailer staged for a rental drop-off" },
-  tearoutDebris: { src: "/work/job-tearout-debris.jpg", alt: "Dump trailer loaded with flooring and tear-out debris from an interior demolition" },
+  junkPile: { src: "/work/svc-junk-removal.jpg", alt: "Mattress, boxes and household junk piled in a carport, ready for a Southern Peach junk removal pickup", clip: "/clips/junk-pile.mp4" },
+  trailerDriveway: { src: "/work/svc-dumpster-rental.jpg", alt: "Southern Peach pickup truck towing a black dump trailer into a residential driveway", clip: "/clips/truck-trailer.mp4" },
+  floorTearout: { src: "/work/svc-light-demolition.jpg", alt: "Southern Peach crew member pulling up old flooring during an interior tear-out", clip: "/clips/floor-tearout.mp4" },
+  furniturePile: { src: "/work/job-furniture-pile.jpg", alt: "Old furniture, chairs, boards and household items gathered under a carport for removal", clip: "/clips/junk-pile.mp4" },
+  cabinetsPile: { src: "/work/job-cabinets-pile.jpg", alt: "Old kitchen cabinets and household junk staged for haul-off", clip: "/clips/cabinets-pile.mp4" },
+  truckHouse: { src: "/work/job-cumming-truck.jpg", alt: "Southern Peach truck with a loaded trailer parked at a home in Cumming, Georgia", clip: "/clips/truck-home.mp4" },
+  excavator: { src: "/work/job-excavator-loading.jpg", alt: "Excavator loading debris into a Southern Peach dump trailer on an Atlanta job site", clip: "/clips/excavator.mp4" },
   debrisPile: { src: "/work/debris-pile.jpg", alt: "Pile of brick, lumber and construction debris next to a house before removal" },
   deckTearout: { src: "/work/deck-tearout.jpg", alt: "Backyard deck boards being torn out during a light demolition job" },
   deckJoists: { src: "/work/deck-joists.jpg", alt: "Deck stripped down to the frame and joists during demolition" },
@@ -73,7 +72,7 @@ export const serviceContent: Record<string, ServiceContent> = {
 
   "dumpster-rental": {
     photo: P.trailerDriveway,
-    photos: [P.fleet, P.excavator],
+    photos: [P.excavator, P.truckHouse],
     answerQ: "How Does Dumpster Rental Work With Southern Peach?",
     answer:
       "We drop a dump trailer in your driveway, you fill it on your own schedule, and we haul it away and dispose of the load when you are done. Rental windows are flexible, there are no permits to chase for driveway placement, and you get one flat price up front.",
@@ -293,7 +292,7 @@ export const serviceContent: Record<string, ServiceContent> = {
   },
 
   "eviction-foreclosure-cleanouts": {
-    photo: P.fleet,
+    photo: P.cabinetsPile,
     photos: [P.furniturePile, P.truckHouse],
     answerQ: "Who Handles Eviction And Foreclosure Cleanouts In Atlanta?",
     answer:
@@ -366,7 +365,7 @@ export const serviceContent: Record<string, ServiceContent> = {
 
   "construction-debris-removal": {
     photo: P.debrisPile,
-    photos: [P.tearoutDebris, P.excavator],
+    photos: [P.floorTearout, P.excavator],
     answerQ: "How Do I Get Rid Of Construction Debris In Atlanta?",
     answer:
       "Southern Peach removes construction and renovation debris across Metro Atlanta in two ways: our crew loads and hauls it for you, or we drop a dump trailer you fill at your own pace. Drywall, lumber, flooring, tile, cabinets, fixtures and packaging are all accepted, and we quote before we load.",

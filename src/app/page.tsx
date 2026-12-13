@@ -67,11 +67,11 @@ export default function HomePage() {
       <Header />
       <main>
         <Hero />
+        <Videos />
         <Services />
         <SeoIntro />
         <Process />
         <Gallery />
-        <Videos />
         <WhatWeHaul />
         <Audiences />
         <ServiceArea />
