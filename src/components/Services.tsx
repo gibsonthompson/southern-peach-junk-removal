@@ -58,16 +58,19 @@ const cards: Card[] = [
   },
 ];
 
-export function Services() {
+export function Services({ city }: { city?: string } = {}) {
+  const where = city ?? "Metro Atlanta";
   return (
     <section className="section svc-band" id="services">
       <div className="wrap">
         <div className="section-head">
-          <span className="kicker">What We Do</span>
-          <h2>Junk Removal, Dumpster Rental And Light Demolition</h2>
+          <span className="kicker">{city ? `Services In ${city}` : "What We Do"}</span>
+          <h2>
+            Junk Removal, Dumpster Rental And Light Demolition{city ? ` In ${city}` : ""}
+          </h2>
           <p>
-            One local crew for the whole job across Metro Atlanta, from a single
-            couch on the curb to a property cleared down to the studs.
+            One local crew for the whole job across {where}, from a single couch on
+            the curb to a property cleared down to the studs.
           </p>
         </div>
         <div className="svc-grid">
