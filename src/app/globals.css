@@ -1885,6 +1885,29 @@ p {
     padding-top: 44px;
     padding-bottom: 26px;
   }
+  /* stacked: the two crew members stand side by side under the copy.
+     They meet at the center line and never overlap each other. */
+  .hero-crew {
+    position: relative;
+    inset: auto;
+    height: clamp(320px, 86vw, 640px);
+    --ch: 100%;
+  }
+  .hero-crew .crew {
+    height: 100%;
+  }
+  .hero-crew .crew-l {
+    left: auto;
+    right: 50%;
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%);
+    mask-image: linear-gradient(90deg, transparent, #000 10%);
+  }
+  .hero-crew .crew-r {
+    right: auto;
+    left: 50%;
+    -webkit-mask-image: linear-gradient(270deg, transparent, #000 10%);
+    mask-image: linear-gradient(270deg, transparent, #000 10%);
+  }
 }
 @media (max-width: 560px) {
   .hero-inner {
@@ -1899,27 +1922,6 @@ p {
   }
   .hero .hero-cta {
     margin-bottom: 22px;
-  }
-  .hero-crew {
-    position: relative;
-    inset: auto;
-    height: clamp(360px, 98vw, 760px);
-    --ch: 100%;
-  }
-  .hero-crew .crew {
-    height: 100%;
-  }
-  .hero-crew .crew-l {
-    left: auto;
-    right: 46%;
-    -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%);
-    mask-image: linear-gradient(90deg, transparent, #000 12%);
-  }
-  .hero-crew .crew-r {
-    right: auto;
-    left: 46%;
-    -webkit-mask-image: linear-gradient(270deg, transparent, #000 12%);
-    mask-image: linear-gradient(270deg, transparent, #000 12%);
   }
 }
 
