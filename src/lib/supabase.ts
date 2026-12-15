@@ -16,6 +16,7 @@ export function getSupabaseAdmin(): SupabaseClient {
 
 export const QUOTE_BUCKET = "quote-photos";
 export const QUOTE_TABLE = "quote_submissions";
+export const CALL_TABLE = "southern_peach_call_clicks";
 export const STATUSES = ["new", "contacted", "quoted", "won", "lost"] as const;
 export type Status = (typeof STATUSES)[number];
 
@@ -30,4 +31,15 @@ export type Submission = {
   details: string | null;
   photo_urls: string[];
   status: Status;
+};
+
+export type CallClick = {
+  id: string;
+  created_at: string;
+  page: string;
+  source: string;
+  device: string | null;
+  city: string | null;
+  region: string | null;
+  referrer: string | null;
 };

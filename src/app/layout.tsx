@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Anton, Archivo } from "next/font/google";
 import { site } from "@/data/site";
 import "./globals.css";
+import { CallTracker } from "@/components/CallTracker";
 
 const anton = Anton({
   weight: "400",
@@ -94,7 +95,10 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
         />
       </head>
-      <body>{children}</body>
+      <body>
+        {children}
+        <CallTracker />
+      </body>
     </html>
   );
 }
